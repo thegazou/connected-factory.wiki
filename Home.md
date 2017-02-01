@@ -1,1 +1,2 @@
-Welcome to the connected-factory wiki!
+[Journal de travail](https://github.com/thegazou/connected-factory/wiki/Journal-de-travail)
+
